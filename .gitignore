@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (if you used one)
+venv/
+env/
+
+# Large datasets (Uncomment the line below if your CSV is larger than 50MB)
+# *.csv
